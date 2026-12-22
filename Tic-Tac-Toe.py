@@ -6,9 +6,22 @@ board = [
 
         
 def show_board():
-    for row in board:
-        print("|".join(row))
-        print("-"*5)
+    
+    print("┌───┬───┬───┐")    #Unicode Box Drawing Characters eta copy past kora 
+    print("| "+board[0][0]+" | "+board[0][1]+" | "+board[0][2]+" | ")  # my logic- print kore kore then ashanurup box enechi
+    print("├───┼───┼───┤") #copy past kora
+    print("| "+board[1][0]+" | "+board[1][1]+" | "+board[1][2]+" | ")  # my logic 
+    print("├───┼───┼───┤") #copy past kora
+    print("| " +board[2][0]+" | "+board[2][1]+" | "+board[2][2]+" | ")  # my logic 
+    print("└───┴───┴───┘") #copy past kora
+    
+    
+    
+    
+    
+    # for row in board:
+    #     print("|".join(row))
+    #     print("-"*5)
         
 def check_winner():
     #check rows
